@@ -1,0 +1,29 @@
+# Raw data
+data/
+hbaac-round2/*.csv
+hbaac-round2/*.parquet
+hbaac-round2/*.zip
+
+# Secrets
+.env
+kaggle.json
+.kaggle/
+*.key
+*.pem
+settings.json
+.gemini/
+.vscode/settings.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# System
+.DS_Store
+
+# Temporary
+*.log
+tmp/
+temp/
